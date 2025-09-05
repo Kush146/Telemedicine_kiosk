@@ -1,68 +1,68 @@
-# 🏥 TeleMedicine Kiosk
+#  TeleMedicine Kiosk
 
 A Flutter-based Android kiosk application for telemedicine services with native Android integration.
 
-## 🚀 Quick Start
+##  Quick Start
 
 ```bash
 # Install dependencies
 flutter pub get
 
-# Run on web (for demo)
+# Run on web 
 flutter run -d chrome
 
 # Build Android APK
 ./scripts/build_apk.sh
 ```
 
-## 🔐 Demo Credentials
+##  Demo Credentials
 - **Username:** `admin`
 - **Password:** `kiosk123`
 
-## 📁 Project Structure
+##  Project Structure
 ```
 telemedicine_kiosk/
-├── README.md                    # This file
-├── lib/                        # Flutter source code
-│   ├── models/                 # Data models
-│   ├── services/               # Business logic
-│   ├── screens/                # UI screens
-│   └── main.dart              # App entry point
-├── android/                    # Native Android code
-├── config/                     # Configuration files
-│   ├── pubspec.yaml           # Dependencies
-│   ├── analysis_options.yaml  # Code analysis
-│   ├── .metadata              # Flutter metadata
-│   └── .gitignore             # Git ignore rules
-├── docs/                       # Documentation
-│   ├── README.md              # Detailed documentation
-│   ├── PROJECT_SUMMARY.md     # Feature overview
+├── README.md                    
+├── lib/                      
+│   ├── models/                 
+│   ├── services/              
+│   ├── screens/         
+│   └── main.dart              
+├── android/                  
+├── config/                    
+│   ├── pubspec.yaml           
+│   ├── analysis_options.yaml  
+│   ├── .metadata              
+│   └── .gitignore             
+├── docs/                      
+│   ├── README.md            
+│   ├── PROJECT_SUMMARY.md     
 │   └── PROJECT_CLEANUP_SUMMARY.md
-└── scripts/                    # Build scripts
-    └── build_apk.sh           # APK build script
+└── scripts/                   
+    └── build_apk.sh           
 ```
 
-## 📖 Documentation
+##  Documentation
 - [Complete Documentation](docs/README.md)
 - [Project Summary](docs/PROJECT_SUMMARY.md)
 - [Cleanup Summary](docs/PROJECT_CLEANUP_SUMMARY.md)
 
-## ✨ Features
-- ✅ Kiosk Mode with auto-boot
-- ✅ Real-time doctor status
-- ✅ Appointment booking
-- ✅ Theme switching
-- ✅ Auto-lock security
-- ✅ Clean Material Design UI
+## Features
+- Kiosk Mode with auto-boot
+-  Real-time doctor status
+-  Appointment booking
+-  Theme switching
+-  Auto-lock security
+-  Clean Material Design UI
 
-## 🛠️ Configuration
+## 🛠Configuration
 All configuration files are located in the `config/` folder:
 - Dependencies and project settings
 - Code analysis rules
 - Git ignore patterns
 - Flutter metadata
 
-## 📱 Native Integration
+##  Native Integration
 The `android/` folder contains:
 - Kotlin source code for kiosk mode
 - Android manifest with permissions
