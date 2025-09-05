@@ -1,0 +1,18 @@
+﻿.env
+__MACOSX/
+.DS_Store
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+
+# Build outputs
+build/
+
+# IDE
+.vscode/
+.idea/
+*.iml
