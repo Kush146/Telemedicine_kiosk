@@ -55,7 +55,7 @@ telemedicine_kiosk/
 -  Auto-lock security
 -  Clean Material Design UI
 
-## 🛠Configuration
+## Configuration
 All configuration files are located in the `config/` folder:
 - Dependencies and project settings
 - Code analysis rules
